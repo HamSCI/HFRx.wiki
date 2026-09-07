@@ -2,15 +2,18 @@ This page is used to keep track of project planning and notes for the F26 senior
 
 ```mermaid
 gantt
-    title Product Launch Plan
+    title HFRx Project Timeline
     dateFormat YYYY-MM-DD
     section Planning
-        Market research      :done, research, 2024-03-01, 10d
-        Define requirements  :done, reqs, after research, 7d
+        Project Concept      :done, concept, 2026-08-24, 2026-08-28
+        Project Definition   :done, definition, after concept, 2026-09-09
+        Project Plan         :active, plan, after definition, 2026-09-14
     section Build
-        Design prototype     :active, proto, after reqs, 14d
-        User testing         :testing, after proto, 7d
+        Midterm Oral Presentation     :milestone, 2026-10-05, 0d
+        Technical Checkout            :milestone, 2026-11-30, 0d
+
     section Launch
-        Marketing campaign   :marketing, after proto, 14d
-        Release day          :milestone, after testing, 0d
+        Final Report                :milestone, 2026-12-02, 0d
+        Intersections Presentation     :milestone, 2026-12-04, 0d
+
 ```
