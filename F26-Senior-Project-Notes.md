@@ -8,11 +8,10 @@ gantt
         Project Concept      :done, concept, 2026-08-24, 2026-08-28
         Project Definition   :done, definition, after concept, 2026-09-09
         Project Plan         :active, plan, after definition, 2026-09-14
-    section Build
+    section Course Milestones
+        Project Plan Presentation          :milestone, present, 2026-09-14
         Midterm Oral Presentation     :milestone, 2026-10-05, 0d
         Technical Checkout            :milestone, 2026-11-30, 0d
-
-    section Launch
         Final Report                :milestone, 2026-12-02, 0d
         Intersections Presentation     :milestone, 2026-12-04, 0d
 
