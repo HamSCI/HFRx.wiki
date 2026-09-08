@@ -25,6 +25,8 @@ gantt
         Attend HamSCI presentation on OSH: 2026-09-10, 1d
         Review current HFRx documentation: 2026-09-10, 20d
         Update HFRx documentation: after test2, 7d
+    section Personnel
+        KC unavailable: done, 2026-10-15, 5d
         
 
 
