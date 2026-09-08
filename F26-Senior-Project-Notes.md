@@ -9,7 +9,7 @@ gantt
         Project Definition   :done, definition, after concept, 2026-09-09
         Project Plan         :active, plan, after definition, 2026-09-14
     section Course Milestones
-        Project Plan Presentation          :milestone, present, 2026-09-14
+        Project Plan Presentation          :milestone, 2026-09-14
         Midterm Oral Presentation     :milestone, 2026-10-05, 0d
         Technical Checkout            :milestone, 2026-11-30, 0d
         Final Report                :milestone, 2026-12-02, 0d
