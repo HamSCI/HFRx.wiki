@@ -20,10 +20,11 @@ gantt
         Procure HFRx components:procurement, 2026-09-14, 15d
         Test components in lab: test, after procurement, 14d
         Deploy station at Farm: deploy, after test, 20d
+        Test station: test2, after deploy, 20d
     section Documentation
         Attend HamSCI presentation on OSH: 2026-09-10, 1d
         Review current HFRx documentation: 2026-09-10, 20d
-        Update HFRx documentation: after deploy, 14d
+        Update HFRx documentation: after test2, 7d
         
 
 
