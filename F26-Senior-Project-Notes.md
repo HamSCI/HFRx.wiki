@@ -5,7 +5,7 @@ gantt
     title HFRx Project Timeline
     dateFormat YYYY-MM-DD
     section Course Milestones
-        Project Plan Presentation          :milestone, 2026-09-14
+        Project Plan Presentation          :milestone, 2026-09-14, 1d
         Midterm Oral Presentation     :milestone, 2026-10-05, 0d
         Technical Checkout            :milestone, 2026-11-30, 0d
         Final Report                :milestone, 2026-12-02, 0d
@@ -13,8 +13,9 @@ gantt
     section Planning
         Project Concept      :done, concept, 2026-08-24, 2026-08-28
         Project Definition   :done, definition, after concept, 2026-09-09
-        Project Plan         :active, plan, after definition, 2026-09-14
+        Project Plan         :active, after definition, 2026-09-14, 1d
     section Build
         Submit Farm research form: done, form, 2026-09-03, 1d
-        Procurement of HFRx components: 2026-09-17, 15d
+        Procurement of HFRx components:procurement, 2026-09-14, 15d
+
 ```
