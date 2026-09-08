@@ -19,10 +19,11 @@ gantt
         Submit Farm research form: done, form, 2026-09-03, 1d
         Procure HFRx components:procurement, 2026-09-14, 15d
         Test components in lab: test, after procurement, 14d
-        Deploy station at Farm: after test, 20d
+        Deploy station at Farm: deploy, after test, 20d
     section Documentation
         Attend HamSCI presentation on OSH: 2026-09-10, 1d
         Review current HFRx documentation: 2026-09-10, 20d
+        Update HFRx documentation: after deploy, 14d
         
 
 
