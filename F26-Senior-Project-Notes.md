@@ -14,8 +14,16 @@ gantt
         Project Concept      :done, concept, 2026-08-24, 2026-08-28
         Project Definition   :done, definition, after concept, 2026-09-09
         Project Plan         :active, after definition, 2026-09-14, 1d
+        Farm Harvest Festival:          harvest, 2026-09-26, 1d
     section Build
         Submit Farm research form: done, form, 2026-09-03, 1d
-        Procurement of HFRx components:procurement, 2026-09-14, 15d
+        Procure HFRx components:procurement, 2026-09-14, 15d
+        Test components in lab: test, after procurement, 14d
+        Deploy station at Farm: after test, 20d
+    section Documentation
+        Attend HamSCI presentation on OSH: 2026-09-10, 1d
+        Review current HFRx documentation: 2026-09-10, 20d
+        
+
 
 ```
