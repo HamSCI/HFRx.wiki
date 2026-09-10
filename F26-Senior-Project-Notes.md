@@ -15,6 +15,7 @@ gantt
         Project Definition   :done, definition, after concept, 2026-09-09
         Project Plan         :active, after definition, 2026-09-14, 1d
         Farm Harvest Festival:          harvest, 2026-09-26, 1d
+        K3LR Site Visit      :k3lr, 2026-10-09, 1d
     section Build
         Submit Farm research form: done, form, 2026-09-03, 1d
         Procure HFRx components:procurement, 2026-09-14, 15d
