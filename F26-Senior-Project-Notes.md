@@ -5,30 +5,41 @@ gantt
     title HFRx Project Timeline
     dateFormat YYYY-MM-DD
     section Course Milestones
-        Project Plan Presentation          :milestone, 2026-09-14, 1d
-        Midterm Oral Presentation     :milestone, 2026-10-05, 0d
-        Technical Checkout            :milestone, 2026-11-30, 0d
-        Final Report                :milestone, 2026-12-02, 0d
-        Intersections Presentation     :milestone, 2026-12-04, 0d
+        Project Plan Presentation        :milestone, 2026-09-14, 0d
+        Progress Review 1                :milestone, 2026-09-21, 0d
+        Progress Review 2                :milestone, 2026-09-28, 0d
+        Midterm Oral Presentation        :milestone, 2026-10-05, 0d
+        Progress Review 3                :milestone, 2026-10-26, 0d
+        Progress Review 4                :milestone, 2026-11-02, 0d
+        Final Report & Intersections     :milestone, 2026-11-11, 0d
+        Progress Review 5                :milestone, 2026-11-16, 0d
+        Progress Review 6                :milestone, 2026-11-23, 0d
+        Final Technical Checkout         :milestone, 2026-11-30, 0d
     section Planning
-        Project Concept      :done, concept, 2026-08-24, 2026-08-28
-        Project Definition   :done, definition, after concept, 2026-09-09
-        Project Plan         :active, after definition, 2026-09-14, 1d
-        Farm Harvest Festival:          harvest, 2026-09-26, 1d
-        K3LR Site Visit      :k3lr, 2026-10-09, 1d
-    section Build
-        Submit Farm research form: done, form, 2026-09-03, 1d
-        Procure HFRx components:procurement, 2026-09-14, 15d
-        Test components in lab: test, after procurement, 14d
-        Deploy station at Farm: deploy, after test, 20d
-        Test station: test2, after deploy, 20d
+        Project Concept                  :done, concept, 2026-08-24, 2026-08-28
+        Project Definition               :done, definition, after concept, 2026-09-09
+        Submit Farm research form        :done, form, 2026-09-03, 1d
+        Farm site approval               :done, approval, after form, 2026-09-10
+        Develop project plan             :active, plan, 2026-09-07, 7d
+        Farm Harvest Festival            :harvest, 2026-09-26, 1d
+        K3LR Site Visit                  :k3lr, 2026-10-09, 1d
     section Documentation
-        Attend HamSCI presentation on OSH: 2026-09-10, 1d
-        Review current HFRx documentation: 2026-09-10, 20d
-        Update HFRx documentation: after test2, 7d
+        Review current HFRx documentation :reviewdoc, 2026-09-07, 28d
+        Prepare and deliver presentations :prespres, 2026-09-14, 28d
+        Update HFRx documentation          :updatedoc, after verify, 14d
+        Prepare final report               :finalreport, after updatedoc, 7d
+    section Hardware
+        Procure HFRx components          :procure, after plan, 21d
+        Assemble & modify hardware       :hwprep, after procure, 21d
+    section Software
+        Install & configure OS/BIOS      :osinstall, 2026-09-28, 14d
+        Configure WSPRDaemon & register  :swconfig, after osinstall, 14d
+    section Integration
+        Integrate hardware               :hwint, after hwprep, 14d
+        Integrate hw/sw & validate at Sears Lab :hwswint, after hwint swconfig, 14d
+    section Testing & Verification
+        Deploy station at Farm           :deploy, after hwswint, 14d
+        Verify station operation & PSWS upload :verify, after deploy, 14d
     section Personnel
-        KC unavailable: done, 2026-10-15, 5d
-        
-
-
+        KC unavailable                   :done, 2026-10-15, 5d
 ```
