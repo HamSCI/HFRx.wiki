@@ -43,3 +43,5 @@ gantt
     section Personnel
         KC unavailable                   :done, 2026-10-15, 5d
 ```
+
+Heathkit documentation example: https://www.vintage-radio.info/download.php?id=24
