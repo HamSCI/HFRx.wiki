@@ -26,7 +26,13 @@ gantt
     section Documentation
         Review current HFRx documentation :reviewdoc, 2026-09-07, 28d
         Prepare and deliver presentations :prespres, 2026-09-14, 28d
-        Update HFRx documentation          :updatedoc, after verify, 7d
+        Docs—About                        :docabout, 2026-09-15, 7d
+        Docs—Mat'ls                     :docmatls, after docabout, 7d
+        Docs—Build                     :docbuild, after docmatls, 14d
+        Docs-Software                     :docsoft, after docbuild, 7d
+        Docs—Antenna                     :doctenna, after docsoft, 7d
+        Docs—Admin                     :docadmin, after doctenna, 7d
+        Revise HFRx documentation          :updatedoc, after verify, 7d
         Prepare final report               :finalreport, after updatedoc, 7d
     section Hardware
         Procure HFRx components          :procure, after plan, 14d
