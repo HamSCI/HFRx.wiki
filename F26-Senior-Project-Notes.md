@@ -19,27 +19,27 @@ gantt
         Project Concept                  :done, concept, 2026-08-24, 2026-08-28
         Project Definition               :done, definition, after concept, 2026-09-09
         Submit Farm research form        :done, form, 2026-09-03, 1d
-        Farm site approval               :done, approval, after form, 2026-09-10
+        Farm site approval                :done, approval, after form, 2026-09-10
         Develop project plan             :active, plan, 2026-09-07, 7d
         Farm Harvest Festival            :harvest, 2026-09-26, 1d
         K3LR Site Visit                  :k3lr, 2026-10-09, 1d
     section Documentation
         Review current HFRx documentation :reviewdoc, 2026-09-07, 28d
         Prepare and deliver presentations :prespres, 2026-09-14, 28d
-        Update HFRx documentation          :updatedoc, after verify, 14d
+        Update HFRx documentation          :updatedoc, after verify, 7d
         Prepare final report               :finalreport, after updatedoc, 7d
     section Hardware
-        Procure HFRx components          :procure, after plan, 21d
-        Assemble & modify hardware       :hwprep, after procure, 21d
+        Procure HFRx components          :procure, after plan, 14d
+        Assemble & modify hardware       :hwprep, after procure, 14d
     section Software
         Install & configure OS/BIOS      :osinstall, 2026-09-28, 14d
         Configure WSPRDaemon & register  :swconfig, after osinstall, 14d
     section Integration
-        Integrate hardware               :hwint, after hwprep, 14d
-        Integrate hw/sw & validate at Sears Lab :hwswint, after hwint swconfig, 14d
+        Integrate hardware               :hwint, after hwprep, 7d
+        Integrate hw/sw & validate at Sears Lab :hwswint, 2026-10-12, 14d
     section Testing & Verification
-        Deploy station at Farm           :deploy, after hwswint, 14d
-        Verify station operation & PSWS upload :verify, after deploy, 14d
+        Deploy station at Farm           :deploy, after hwswint, 10d
+        Verify station operation & PSWS upload :verify, after deploy, 10d
     section Personnel
         KC unavailable                   :done, 2026-10-15, 5d
 ```
