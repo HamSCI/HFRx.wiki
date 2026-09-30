@@ -1,4 +1,5 @@
 This page is used to keep track of project planning and notes for the F26 senior project to deploy an HFRx station at CWRU Farm.
+
 ```mermaid
 gantt
     title Reproducible Guide for Personal Space Weather Station Deployment
